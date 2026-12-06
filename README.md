@@ -4,7 +4,7 @@ The theme of my personal website [oliverschwarz.info](https://oliverschwarz.info
 CMS [Kirby](https://getkirby.com). It contains the templates, snippets, blueprints and assets
 that turn a plain Kirby installation into my website.
 
-The current version runs on Kirby 5. The move to Kirby 6 is planned for version 3.0.0.
+The current version runs on Kirby 6.
 
 ## What's in this repo
 
@@ -18,7 +18,7 @@ The `.htaccess` file is maintained on the server only.
 
 ## Requirements
 
-- [Kirby](https://getkirby.com) 5 and PHP 8.2 or newer
+- [Kirby](https://getkirby.com) 6 and PHP 8.3 or newer
 - Third-party plugins, installed in `site/plugins/`:
   - [bnomei/kirby3-feed](https://github.com/bnomei/kirby3-feed) (version 6.0.0) for the RSS feed
 
