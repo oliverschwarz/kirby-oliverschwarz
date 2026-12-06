@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-06
+
 ### Changed
 - **Breaking:** Blueprints migrated to Kirby 6. They no longer work with Kirby 5.
   - Sections are now fields: `pages` sections became `pagelist` fields, `headline` became `label`,
@@ -61,7 +63,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - First version of the theme: templates and blueprints for the website,
   h-entry and h-card microformats, and publishing dates for articles.
 
-[Unreleased]: https://github.com/oliverschwarz/kirby-oliverschwarz/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/oliverschwarz/kirby-oliverschwarz/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/oliverschwarz/kirby-oliverschwarz/compare/v2.1.0...v3.0.0
 [2.1.0]: https://github.com/oliverschwarz/kirby-oliverschwarz/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/oliverschwarz/kirby-oliverschwarz/compare/v1.0.0...v2.0.0
 [1.0.0]: https://github.com/oliverschwarz/kirby-oliverschwarz/releases/tag/v1.0.0
