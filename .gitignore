@@ -30,6 +30,10 @@ Icon
 /site/sessions/
 /site/config/
 
+# Third-party plugins (documented in README.md)
+# ---------------
+/site/plugins/
+
 # Content
 # ---------------
 /content/
