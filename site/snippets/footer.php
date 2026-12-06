@@ -13,6 +13,11 @@
       <?php endif ?>
     </section>
 
+    <section class="footer-webring">
+      <h3>Uberblogr Webring</h3>
+      <p>Hey, I am <a href="https://uberblogr.de/home/oliverschwarz">a member of the Uberblogr Webring</a>. You can <a href="https://uberblogr.de/prev/oliverschwarz" title="Previous blog">move back</a> and <a href="https://uberblogr.de/next/oliverschwarz" title="Next blog">forth</a> between interesting blogs.</p>
+    </section>
+
     <!-- Navigation sections -->
     <section class="footer-nav">
         <h3>Navigation</h3>
@@ -34,7 +39,7 @@
                 <li><a href="https://webbkoll.dataskydd.net/en/results?url=https%3A%2F%2Foliverschwarz.info%2F">Data privacy check</a></li>
             </ul>
         </div>
-        <p>When I am working on this website, I always listen to <a href="https://chillhop.com">Chillhop radio</a>.</p>
+        <p>When I am working on this website, I always listen to <a href="https://chillhop.com">Chillhop radio</a>. I am listed in <a href="https://uberblogr.de/home/oliverschwarz">the awesome UberBlogr webring</a>. You can find me on <a rel="me" href="https://indieweb.social/@oliverschwarz">Mastodon</a>, too. I am <a href="https://1x.engineer">a 1x engineer</a>.</p>
     </section>
 
   </div>
@@ -47,3 +52,6 @@
     </section>
 
 </footer>
+
+</body>
+</html>
