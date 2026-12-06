@@ -40,6 +40,9 @@
 <?php endif; ?>
 
     <link rel="alternate" type="application/rss+xml" title="Latest articles" href="<?php echo site()->url(); ?>/feed/">
+<?php if ($pirsch = option('pirsch.code')): ?>
+    <script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="<?= esc($pirsch, 'attr') ?>"></script>
+<?php endif ?>
 
 </head>
 <body>
