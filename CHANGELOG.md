@@ -23,6 +23,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - htaccess template: the Content Security Policy allows Pirsch and `data:` images,
   and an old article URL is redirected to its new location.
 - Third-party plugins in `site/plugins/` are no longer tracked in Git.
+- The README describes the current setup, requirements, configuration and local development.
+  The list of goals for version 2 was removed.
 
 ### Fixed
 - Inline code is readable in night shift mode (#3).
