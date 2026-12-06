@@ -14,10 +14,9 @@ if ($latest): ?>
                 <h1><?= $latest->title(); ?></h1>
                 <time datetime="<?= $latest->date()->toDate('c') ?>" class="date" pubdate><?= $latest->date()->toDate('F d, Y'); ?></time>
                 <?php snippet('tagline', ['page' => $latest]) ?>
-                <?php if($image = $latest->images()->first()): ?>
-                <img src="<?= $image->url() ?>" alt="<?= $image->alt()->esc() ?>">
-                <?php endif; ?>
-                <?= $latest->text()->kirbytext(); ?>
+                <div class="article-content">
+                    <?= $latest->text()->kt(); ?>
+                </div>
             </article>
 <?php endif; ?>
 
