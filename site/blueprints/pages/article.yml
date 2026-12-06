@@ -22,22 +22,19 @@ columns:
 
   sidebar:
     width: 1/3
-    sections:
-      meta:
-        type: fields
-        fields:
-          date:
-            label: Published on
-            type: date
-            time: true
-          images:
-            label: Images
-            type: files
-          author:
-            type: users
-          tags:
-            type: tags
-          excerpt:
-            type: textarea
-            size: small
-            buttons: false
+    fields:
+      date:
+        label: Published on
+        type: date
+        time: true
+      images:
+        label: Images
+        type: filepicker
+      author:
+        type: userpicker
+      tags:
+        type: tags
+      excerpt:
+        type: textarea
+        size: small
+        buttons: false

@@ -1,3 +1,21 @@
 title: Site
-preset: pages
-unlisted: true
+
+columns:
+  left:
+    width: 1/2
+    fields:
+      drafts:
+        type: pagelist
+        label: Drafts
+        status: draft
+      unlisted:
+        type: pagelist
+        label: Unlisted
+        status: unlisted
+  right:
+    width: 1/2
+    fields:
+      listed:
+        type: pagelist
+        label: Published
+        status: listed

@@ -20,10 +20,7 @@ columns:
         size: medium
   sidebar:
     width: 1/3
-    sections:
-      meta:
-        type: fields
-        fields:
-          images:
-            label: Images
-            type: files
+    fields:
+      images:
+        label: Images
+        type: filepicker

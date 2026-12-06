@@ -1,5 +1,5 @@
-type: pages
-headline: Articles
+type: pagelist
+label: Articles
 info: "{{ page.date.toDate('d.m.Y') }}"
 template: article
 empty: No articles yet

@@ -3,21 +3,21 @@ title: Blog
 columns:
   left:
     width: 1/2
-    sections:
+    fields:
       drafts:
         extends: sections/articles
-        headline: Drafts
+        label: Drafts
         status: draft
 
       unlisted:
         extends: sections/articles
-        headline: In Review
+        label: In Review
         status: unlisted
 
   right:
     width: 1/2
-    sections:
+    fields:
       listed:
         extends: sections/articles
-        headline: Published
+        label: Published
         status: listed

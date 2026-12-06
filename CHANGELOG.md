@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- **Breaking:** Blueprints migrated to Kirby 6. They no longer work with Kirby 5.
+  - Sections are now fields: `pages` sections became `pagelist` fields, `headline` became `label`,
+    and the `fields` sections in the sidebars were unwrapped.
+  - The removed `preset` option was replaced: `site.yml` now defines explicit `pagelist` fields
+    for drafts, unlisted and published pages.
+  - Picker fields renamed: `files` to `filepicker`, `users` to `userpicker`.
+
 ## [2.1.0] - 2026-12-06
 
 ### Added
