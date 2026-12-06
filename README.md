@@ -8,12 +8,13 @@ The current version runs on Kirby 5. The move to Kirby 6 is planned for version 
 
 ## What's in this repo
 
-- `assets/`: CSS, logos, favicon and a template for the `.htaccess` file
+- `assets/`: CSS, logos and favicon
 - `site/blueprints/`: Panel blueprints
 - `site/snippets/` and `site/templates/`: the frontend
 
 Not in this repo (see `.gitignore`): Kirby itself (`kirby/`, `index.php`), the content,
-the site config, user accounts, third-party plugins, cache, sessions and media.
+the site config, the `.htaccess` file, user accounts, third-party plugins, cache, sessions and media.
+The `.htaccess` file is maintained on the server only.
 
 ## Requirements
 

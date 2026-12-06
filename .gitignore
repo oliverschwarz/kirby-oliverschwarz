@@ -38,6 +38,10 @@ Icon
 # ---------------
 /content/
 
+# Server config (maintained on the server only)
+# ---------------
+/.htaccess
+
 # Kirby
 # ---------------
 /kirby/

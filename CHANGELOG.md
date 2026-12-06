@@ -20,11 +20,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `rel="me"` profile links: Mastodon on indieweb.social replaces Twitter and mastodon.social.
 - The latest article on the start page uses the same layout as the single article page,
   without a separate lead image.
-- htaccess template: the Content Security Policy allows Pirsch and `data:` images,
-  and an old article URL is redirected to its new location.
 - Third-party plugins in `site/plugins/` are no longer tracked in Git.
 - The README describes the current setup, requirements, configuration and local development.
   The list of goals for version 2 was removed.
+
+### Removed
+- The htaccess template is no longer part of this repo. The `.htaccess` file is maintained
+  on the server only and ignored by Git.
 
 ### Fixed
 - Inline code is readable in night shift mode (#3).
